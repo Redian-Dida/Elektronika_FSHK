@@ -1,0 +1,4 @@
+Nr.,Kondensatori,Frekuenca (Hz),Vin (Vpp),Vout (Vpp),Amplifikimi
+1,33n M63 (33 nF),1000,5.0,2.0,0.4
+2,3n3 K100 (3.3 nF),1000,5.0,4.9,0.9800000000000001
+3,33n M61 (33 nF),1000,5.0,2.0,0.4
